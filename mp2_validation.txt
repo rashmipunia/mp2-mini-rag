@@ -1,0 +1,43 @@
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_income_start_year
+      Q: For a Jeevan Utsav policy with a 10-year premium paying term, from which policy year does the Regular Income Benefit start, and how much is paid each year?
+      Cited: 01_overview_eligibility.pdf, 02_benefits_riders.pdf
+      Expected: 02_benefits_riders.pdf
+      Facts matched: 1/2
+      Latency: 2504ms
+
+  ✓ q2_grace_period_lapse
+      Q: How long is the grace period for paying premiums, and what happens if the premium is still not paid after it ends?
+      Cited: 03_premiums_revival_paidup.pdf
+      Expected: 03_premiums_revival_paidup.pdf
+      Facts matched: 4/4
+      Latency: 2675ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_sum_assured_limits
+      Q: What are the minimum and maximum Basic Sum Assured allowed under LIC's Jeevan Utsav?
+      Cited: 01_overview_eligibility.pdf
+      Expected: 01_overview_eligibility.pdf
+      Facts matched: 1/2
+      Latency: 2194ms
+
+  ✓ q4_policy_loan_rules
+      Q: When can a policyholder take a loan under Jeevan Utsav, and what loan interest rate applies to loans sanctioned between 1st May 2024 and 30th April 2025?
+      Cited: 04_surrender_loan_freelook.pdf
+      Expected: 04_surrender_loan_freelook.pdf
+      Facts matched: 3/3
+      Latency: 2431ms
+
+  ✓ q5_paidup_income_option1
+      Q: Under Option I (Regular Income Benefit), if a policy becomes paid-up with a Paid-up Sum Assured of Rs 3,50,000, what yearly income is payable and from when does it start?
+      Cited: 03_premiums_revival_paidup.pdf, 04_surrender_loan_freelook.pdf
+      Expected: 03_premiums_revival_paidup.pdf
+      Facts matched: 1/2
+      Latency: 2511ms
+
+  Source-match: 3/3
